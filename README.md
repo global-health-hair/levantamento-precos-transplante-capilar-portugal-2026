@@ -1,11 +1,11 @@
 # Levantamento de preços de transplante capilar em Portugal (novembro de 2026)
 
-Dados abertos do levantamento publicado em https://transplantecapilarturquiapt.com/precos-transplante-capilar-portugal-levantamento/
+Dados abertos do levantamento publicado em [Quanto custa um transplante capilar em Portugal? (transplantecapilarturquiapt.com)](https://transplantecapilarturquiapt.com/precos-transplante-capilar-portugal-levantamento/)
 
 - DOI (Zenodo): [10.5281/zenodo.24484776](https://doi.org/10.5281/zenodo.24484776)
-- Cópia no Internet Archive: https://archive.org/details/levantamento-precos-transplante-capilar-portugal-2026
-- Também no Kaggle: https://www.kaggle.com/datasets/globalhealthhair/precos-transplante-capilar-portugal-2026
-- Também no Hugging Face: https://huggingface.co/datasets/global-health-hair/levantamento-precos-transplante-capilar-portugal-2026
+- Cópia no [Internet Archive](https://archive.org/details/levantamento-precos-transplante-capilar-portugal-2026)
+- Também no [Kaggle](https://www.kaggle.com/datasets/globalhealthhair/precos-transplante-capilar-portugal-2026)
+- Também no [Hugging Face](https://huggingface.co/datasets/global-health-hair/levantamento-precos-transplante-capilar-portugal-2026)
 
 ## O que contém
 - `levantamento-precos-transplante-capilar-portugal-2026.csv`: um registo por valor publicado, com código anónimo (PT-1, E-1…), tipo de fonte, tipo de valor, valor literal, unidade, IVA, atualização indicada na página e data de recolha.
