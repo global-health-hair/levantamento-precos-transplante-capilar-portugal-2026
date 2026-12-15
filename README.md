@@ -29,3 +29,12 @@ Elaborado pelo Dpto. Marketing da Global Health Hair, clínica de transplante ca
 
 ## Licença
 CC BY 4.0 — pode reutilizar os dados citando a fonte.
+
+
+## Outras publicações sobre este levantamento
+
+- [Guia de preços (Google Sites)](https://sites.google.com/view/transplante-capilar-istambul)
+- [Transplante capilar na Turquia para pacientes de Portugal (Google Sites)](https://sites.google.com/view/transplante-capilar-turquia-pt)
+- [Newsletter: Portugal ou Turquia?](https://ghhportugal.substack.com/p/transplante-capilar-em-portugal-ou)
+- [Preços de transplante capilar: resumo dos dados (Webflow)](https://transplante-capilar-precos.webflow.io/)
+- [O que está incluído num pack de 1.990 € (Telegraph)](https://telegra.ph/Transplante-capilar-na-Turquia-o-que-est%C3%A1-inclu%C3%ADdo-num-pack-de-1990-12-05)
