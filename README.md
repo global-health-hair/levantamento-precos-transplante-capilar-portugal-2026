@@ -38,3 +38,9 @@ CC BY 4.0 — pode reutilizar os dados citando a fonte.
 - [Newsletter: Portugal ou Turquia?](https://ghhportugal.substack.com/p/transplante-capilar-em-portugal-ou)
 - [Preços de transplante capilar: resumo dos dados (Webflow)](https://transplante-capilar-precos.webflow.io/)
 - [O que está incluído num pack de 1.990 € (Telegraph)](https://telegra.ph/Transplante-capilar-na-Turquia-o-que-est%C3%A1-inclu%C3%ADdo-num-pack-de-1990-12-05)
+
+- [Levantamento de preços em Portugal 2026 (GitHub Pages)](https://global-health-hair.github.io/levantamento-precos-transplante-capilar-portugal-2026/)
+- [Quanto custa um transplante capilar em Portugal e na Turquia (Blogger)](https://ghhportugal.blogspot.com/2026/12/quanto-custa-um-transplante-capilar-em.html)
+- [Os mesmos dados no Codeberg Pages](https://ghh-portugal.codeberg.page/levantamento-precos-transplante-capilar-portugal-2026/)
+- [Preços de transplante capilar em Portugal 2026 (newsletter Beehiiv)](https://global-healths-newsletter.beehiiv.com/p/precos-transplante-capilar-portugal-2026)
+- [Quanto custa um transplante capilar na Turquia, visto de Portugal (Systeme)](https://transplante-capilar-turquia-pt.systeme.io/guia/quanto-custa-transplante-capilar-turquia-portugal)
