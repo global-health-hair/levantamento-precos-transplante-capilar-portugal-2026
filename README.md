@@ -7,19 +7,22 @@ Dados abertos do levantamento publicado em [Quanto custa um transplante capilar 
 - Também no [Kaggle](https://www.kaggle.com/datasets/globalhealthhair/precos-transplante-capilar-portugal-2026)
 - Também no [Hugging Face](https://huggingface.co/datasets/global-health-hair/levantamento-precos-transplante-capilar-portugal-2026)
 
+## Correção de 22 de dezembro de 2026
+A versão inicial indicava uma única clínica com preço próprio e 7 sem valor, e dizia que nenhuma indicava se o IVA estava incluído. Uma dessas 7 já publicava «desde 2500 € (com IVA incluído)» numa página do seu site que não tínhamos lido. O texto desta página e o ficheiro CSV estão corrigidos. O relatório em PDF, a versão 1.0 no Zenodo e outras cópias podem ainda conter os números anteriores.
+
 ## O que contém
 - `levantamento-precos-transplante-capilar-portugal-2026.csv`: um registo por valor publicado, com código anónimo (PT-1, E-1…), tipo de fonte, tipo de valor, valor literal, unidade, IVA, atualização indicada na página e data de recolha.
 - `levantamento-precos-transplante-capilar-portugal-2026.pdf`: o relatório completo.
 
 ## Resultados principais
 - 18 marcas procuradas; segundo as fontes consultadas, 15 fazem transplante capilar em Portugal; foi possível ler a página de 11.
-- Apenas 1 publica um intervalo de preços próprio (2.300 € a 6.700 €); 3 indicam valores «de mercado»; 7 não indicam qualquer valor.
-- Os quatro valores publicados por clínicas em Portugal ficam entre 2.300 € e 7.000 €.
+- 2 publicam um preço próprio (uma, um intervalo de 2.300 € a 6.700 €; outra, «desde 2500 €», com IVA incluído); 3 indicam valores «de mercado»; 6 não indicam qualquer valor nas páginas que lemos.
+- Os quatro intervalos publicados por clínicas em Portugal ficam entre 2.300 € e 7.000 €; a quinta indica apenas um valor mínimo («desde 2500 €»).
 - Em páginas de clínicas estrangeiras e de um portal que apresentam um «preço em Portugal», os intervalos vão de 2.500 € a 25.000 €.
-- Em nenhuma cifra de clínicas em Portugal consta se o IVA está incluído.
+- Só um dos valores publicados por clínicas em Portugal indica que o IVA está incluído.
 
 ## Metodologia
-Páginas públicas, lidas sem iniciar sessão, sem preencher formulários e sem aceitar cookies. Primeira recolha a 29 de setembro de 2026, repetida a 9 de novembro de 2026; usam-se os valores de 9 de novembro. Páginas inacessíveis não foram contadas como «não publica». Não se calcularam médias nem percentagens de poupança, não se converteram moedas e não se pediram orçamentos.
+Páginas públicas, lidas sem iniciar sessão, sem preencher formulários e sem aceitar cookies. Primeira recolha a 29 de setembro de 2026, repetida a 9 de novembro de 2026; usam-se os valores de 9 de novembro, exceto o da Clínica PT-5, lido a 22 de dezembro de 2026. Páginas inacessíveis não foram contadas como «não publica». Não se calcularam médias nem percentagens de poupança, não se converteram moedas e não se pediram orçamentos.
 
 ## Limites
 Os sites mudam; um valor pode ter sido atualizado depois da data de recolha. Não se indicam nomes de clínicas nem de portais; a lista de fontes, com ligações e cópias datadas, está disponível para jornalistas através de info@transplantecapilarturquiapt.com.
