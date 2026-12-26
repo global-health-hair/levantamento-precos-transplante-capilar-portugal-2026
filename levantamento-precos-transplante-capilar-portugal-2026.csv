@@ -1,9 +1,14 @@
 codigo,tipo_fonte,tipo_valor,valor_literal,unidade,iva,atualizacao_indicada_na_pagina,data_recolha
 PT-1,clínica em Portugal,preço próprio,"pode custar desde 2300 euros até 6700 euros",por intervenção (1.000 a 3.000 unidades foliculares),não consta,não consta,2026-11-09
-PT-2,clínica em Portugal,valor de mercado,"em Lisboa o valor pode variar entre os 2500€ e os 7000€",por transplante (Lisboa),não consta,2022 (metadados),2026-11-09
+PT-2,clínica em Portugal,preço próprio,"pode variar entre 3500 € e 7000 €",por transplante,não consta,não consta,2026-12-25
+PT-2 (outra página),clínica em Portugal,valor de mercado,"em Lisboa o valor pode variar entre os 2500€ e os 7000€",por transplante (Lisboa),não consta,2022 (metadados),2026-11-09
+PT-2 (página do transplante),clínica em Portugal,valor de mercado,"Em média o preço de um transplante capilar em Lisboa situa-se em torno dos 4000€ a 7000€",por transplante (Lisboa),não consta,não consta,2026-12-25
+PT-2 (página geral),clínica em Portugal,valor de mercado,"um transplante capilar em Lisboa pode rondar os 4000€",por transplante (Lisboa),não consta,não consta,2026-12-25
+PT-2 (blogue),clínica em Portugal,valor de mercado,"O custo médio de um transplante capilar ronda os 3000€ e os 6000€",por transplante,não consta,jun. 2023 (metadados),2026-12-25
 PT-3,clínica em Portugal,valor de mercado,"os preços variam em média entre 3000€ e 6000€",por transplante,não consta,ago. 2025 (metadados),2026-11-09
 PT-4,clínica em Portugal,valor de mercado,"encontram-se com frequência valores entre os 4.000 e os 6.000 euros",por transplante,não consta,não consta,2026-11-09
 PT-5,clínica em Portugal,preço próprio,"Preço: desde 2500 € (com IVA incluído)",não consta,incluído,não consta,2026-12-22
+PT-5 (outra página),clínica em Portugal,valor de mercado,"Em média, pode custar entre 2500€ e 9000€","por transplante, Portugal",não consta,não consta,2026-12-25
 PT-6 a PT-11,clínicas em Portugal (6),sem valor,"avaliação, simulador ou «on request»",—,—,—,2026-11-09
 C-1,portal,«preço em Portugal»,"2 500 € e 6 000 €",por intervenção,não consta,15-out-2026,2026-11-09
 E-1,clínica estrangeira,«preço em Portugal»,"3.500 € e 9.000 €",por intervenção,não consta,set. 2026,2026-11-09
